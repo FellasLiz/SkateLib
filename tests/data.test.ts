@@ -1,0 +1,2 @@
+import {describe,it,expect} from 'vitest'; import data from '../src/data/tricks.json';
+describe('trick reference dataset',()=>{it('has unique ids and names',()=>{expect(new Set(data.map(x=>x.id)).size).toBe(data.length);expect(new Set(data.map(x=>x.name.toLowerCase())).size).toBe(data.length)});it('has generated children linked to a parent',()=>{const ids=new Set(data.map(x=>x.id));expect(data.filter(x=>x.parentId).every(x=>ids.has(x.parentId!))).toBe(true)});it('keeps difficulty within scale',()=>{expect(data.every(x=>x.difficulty>=1&&x.difficulty<=10)).toBe(true)})});
