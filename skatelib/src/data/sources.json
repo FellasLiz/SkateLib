@@ -1,0 +1,38 @@
+[
+  {
+    "id": "skateboardsession",
+    "title": "Complete Skateboarding Trick Glossary",
+    "url": "https://skateboardsession.com/skateboarding-tricks-list/",
+    "type": "glossary"
+  },
+  {
+    "id": "radrat",
+    "title": "Skateboarding Glossary",
+    "url": "https://radratvideo.com/glossary/",
+    "type": "glossary"
+  },
+  {
+    "id": "iscp",
+    "title": "ISCP & SKATZ Glossary Terminology",
+    "url": "https://goskatzboarding.com/wp-content/uploads/2021/04/210406_ISCP_SKATZ_GlossaryTerminology_Watermarked.pdf",
+    "type": "technical glossary"
+  },
+  {
+    "id": "olympic",
+    "title": "Skateboarding Overview \u2014 Paris 2024 Team Leaders Guide",
+    "url": "https://www.olympic.sk/sites/default/files/field_media_file/2024-07/Paris%202024%20%E2%80%93%20Skateboarding%20Team%20Leaders%20Guide_July%202024.pdf",
+    "type": "sport overview"
+  },
+  {
+    "id": "skatewiki",
+    "title": "Skateboard glossary from A to Z",
+    "url": "https://blog.skate.ch/en/wiki/glossar",
+    "type": "glossary"
+  },
+  {
+    "id": "thrillappeal",
+    "title": "Every Skateboard Trick Name, Sorted by Category",
+    "url": "https://thrillappeal.com/skateboard-tricks",
+    "type": "categorized reference"
+  }
+]
