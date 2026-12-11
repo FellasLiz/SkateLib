@@ -59,3 +59,16 @@ This version is an informational taxonomy, not a training guide. It intentionall
 The seed taxonomy was cross-checked against the following independent references:
 
 - [Complete Skateboarding Trick Glossary](https://skateboardsession.com/skateboarding-tricks-list/) — glossary\n- [Skateboarding Glossary](https://radratvideo.com/glossary/) — glossary\n- [ISCP & SKATZ Glossary Terminology](https://goskatzboarding.com/wp-content/uploads/2021/04/210406_ISCP_SKATZ_GlossaryTerminology_Watermarked.pdf) — technical glossary\n- [Skateboarding Overview — Paris 2024 Team Leaders Guide](https://www.olympic.sk/sites/default/files/field_media_file/2024-07/Paris%202024%20%E2%80%93%20Skateboarding%20Team%20Leaders%20Guide_July%202024.pdf) — sport overview\n- [Skateboard glossary from A to Z](https://blog.skate.ch/en/wiki/glossar) — glossary\n- [Every Skateboard Trick Name, Sorted by Category](https://thrillappeal.com/skateboard-tricks) — categorized reference\n
+
+## Rider profile and catalogue admin (v1.1)
+
+- Open the administration panel with **Command + F6** on macOS or **Ctrl + F6** on Windows/Linux (the visible Admin button also opens it).
+- Enter the configured client-side password to edit catalogue metadata: name, category/group, subgroup, editorial difficulty, description, aliases, stance/direction labels, terrain/search tags, attribution, year, prerequisite/parent references, and source IDs.
+- Catalogue edits are saved in this browser's local storage. Use **Export JSON** to save the edited catalogue, or **Import JSON** to load an export. To publish edits for all visitors, incorporate the exported data into `src/data/tricks.json` and deploy the site again.
+- The Rider Profile page supports a rider name, avatar, short bio, preferred terrain, and skate style. Profile data is local to the current browser.
+
+### Important security and hosting notes
+
+This is a static GitHub Pages app. The admin password is checked in client-side code and is visible to anyone inspecting the built JavaScript; it is only a convenience gate, not secure authentication. Local profile and catalogue changes do not sync across devices or users. A backend and real authentication are required for secure, shared administration.
+
+The profile intentionally focuses on identity and preferences rather than trick-performance or progression scores. The catalogue remains a naming/classification reference and does not provide trick tutorials or coaching instructions.
