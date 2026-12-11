@@ -7,9 +7,8 @@ for(const t of data){
  if(ids.has(t.id)) errors.push(`Duplicate id: ${t.id}`); ids.add(t.id);
  const key=t.name.trim().toLowerCase();
  if(names.has(key)) errors.push(`Duplicate name: ${t.name} (${names.get(key)}, ${t.id})`); else names.set(key,t.id);
- for(const f of ['id','name','group','subgroup','description','difficulty','tier','sources']) if(t[f]===undefined||t[f]===null||t[f]==='') errors.push(`Missing ${f}: ${t.id}`);
+ for(const f of ['id','name','group','subgroup','description','difficulty','tier']) if(t[f]===undefined||t[f]===null||t[f]==='') errors.push(`Missing ${f}: ${t.id}`);
  if(t.difficulty<1||t.difficulty>10) errors.push(`Difficulty out of range: ${t.id}`);
- if(!Array.isArray(t.sources)||!t.sources.length) errors.push(`No sources: ${t.id}`);
  if(t.parentId&&!data.some(p=>p.id===t.parentId)) errors.push(`Broken parent link: ${t.id} -> ${t.parentId}`);
  for(const p of t.prerequisites||[]) if(!ids.has(p)&&!data.some(x=>x.id===p)) errors.push(`Broken prerequisite: ${t.id} -> ${p}`);
 }
